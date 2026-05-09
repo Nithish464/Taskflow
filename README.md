@@ -111,3 +111,29 @@ Open: http://localhost:5173
 - **Frontend**: Vercel (`npm run build` → deploy `dist/`)
 - **Backend**: Render (free tier Node.js server)
 - **Database**: MongoDB Atlas (free 512MB cluster)
+
+
+# TaskFlow — Real-time Project Management App
+
+![Live](https://img.shields.io/badge/TaskFlow-Live-brightgreen)
+![MERN](https://img.shields.io/badge/Stack-MERN-blue)
+![Socket.io](https://img.shields.io/badge/Realtime-Socket.io-black)
+
+> Full-stack real-time Kanban board built with MERN Stack, Socket.io, JWT Auth, Redux Toolkit & Drag-Drop.
+
+## 🌐 Live Demo
+- **App:** https://taskflow-tau-cyan.vercel.app
+- **API:** https://taskflow-iu8p.onrender.com
+
+## ✨ Features
+- Drag & Drop Kanban Board
+- Real-time Collaboration (Socket.io)
+- JWT Auth with Refresh Token
+- Redux Toolkit State Management
+- Role-based Access Control
+- Task Labels, Due Dates, Comments
+
+## 🛠 Tech Stack
+**Frontend:** React.js, Redux Toolkit, Socket.io-client, React Beautiful DnD
+**Backend:** Node.js, Express.js, Socket.io, MongoDB, Mongoose, JWT
+**Deploy:** Vercel (Frontend) + Render (Backend) + MongoDB Atlas
